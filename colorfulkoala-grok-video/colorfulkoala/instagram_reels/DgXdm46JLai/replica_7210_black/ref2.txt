@@ -1,0 +1,2 @@
+Reference images: <IMAGE_0> is the woman for all shots in this clip: use exactly her face, skin, hair, body, ivory tank top and white sneakers; <IMAGE_1> is the black 7210 leggings pure side view (use for the leggings only), <IMAGE_2> is the waist close-up of the same leggings (use for the leggings only), <IMAGE_3> is the back view of the same leggings (use for the leggings only). Do not copy the studio background of the references.
+

@@ -1,0 +1,2 @@
+Reference images: <IMAGE_0> is the woman for all shots in this clip: use exactly her face, skin, hair and body (her top and shoes change in each shot as described below); <IMAGE_1> is the black 7210 leggings full-body front view (use for the leggings only; do not copy the face, hair, tank top or bare feet of the model in it), <IMAGE_2> is the back view of the same leggings (use for the leggings only).
+

@@ -1,0 +1,2 @@
+Reference images (garment only; do not copy the face, hair, tank top or bare feet of the model in the references): <IMAGE_0> is the black 7210 leggings full-body front view, <IMAGE_1> is the waist close-up of the same leggings (front waistband, no front seam, inner-thigh seam), <IMAGE_2> is the back view of the same leggings (wide waistband, V-shaped seam, tiny tone-on-tone dot logo).
+
