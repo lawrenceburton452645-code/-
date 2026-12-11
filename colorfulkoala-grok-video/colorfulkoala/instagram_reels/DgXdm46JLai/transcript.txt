@@ -1,0 +1,6 @@
+结论：这条 Reels 没有口播，音轨是背景音乐（频谱显示全程是节奏性的音乐）。
+faster-whisper 的输出是模型对音乐的幻觉，两次结果互相矛盾，开 VAD 后没有识别出任何语音：
+- small 模型，不开 VAD：[ 0.00 - 24.38] Thanks for watching guys!   （"Thanks for watching guys!"＝"谢谢大家观看！"）
+- small 模型，开 VAD：  [ 0.27 -  0.95] You   （no_speech_prob=0.72）
+- base 模型，不开 VAD： [17.28 - 23.68] I'll see you guys in the next video.   （"下个视频再见！"）
+- base 模型，开 VAD：  无
