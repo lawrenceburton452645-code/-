@@ -1,0 +1,1504 @@
+{
+ "1730207819356213554": {
+  "total_qty": 4133,
+  "return_qty": 151,
+  "return_rate_pct": 3.7,
+  "styles": {
+   "7210": 2582,
+   "7211": 1551
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 2418,
+    "pct": 58.5,
+    "return_qty": 72,
+    "return_rate_pct": 3.0,
+    "avg_price": 22.03
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 362,
+    "pct": 8.8,
+    "return_qty": 14,
+    "return_rate_pct": 3.9,
+    "avg_price": 20.4
+   },
+   {
+    "color": "Espresso",
+    "qty": 307,
+    "pct": 7.4,
+    "return_qty": 11,
+    "return_rate_pct": 3.6,
+    "avg_price": 20.56
+   },
+   {
+    "color": "Cocoa",
+    "qty": 242,
+    "pct": 5.9,
+    "return_qty": 17,
+    "return_rate_pct": 7.0,
+    "avg_price": 20.89
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 178,
+    "pct": 4.3,
+    "return_qty": 6,
+    "return_rate_pct": 3.4,
+    "avg_price": 19.46
+   },
+   {
+    "color": "Plum Red",
+    "qty": 154,
+    "pct": 3.7,
+    "return_qty": 8,
+    "return_rate_pct": 5.2,
+    "avg_price": 18.89
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 141,
+    "pct": 3.4,
+    "return_qty": 8,
+    "return_rate_pct": 5.7,
+    "avg_price": 14.47
+   },
+   {
+    "color": "Dark Jasper",
+    "qty": 105,
+    "pct": 2.5,
+    "return_qty": 4,
+    "return_rate_pct": 3.8,
+    "avg_price": 15.74
+   },
+   {
+    "color": "Mulberry Purple",
+    "qty": 98,
+    "pct": 2.4,
+    "return_qty": 3,
+    "return_rate_pct": 3.1,
+    "avg_price": 14.05
+   },
+   {
+    "color": "Eclipse",
+    "qty": 81,
+    "pct": 2.0,
+    "return_qty": 8,
+    "return_rate_pct": 9.9,
+    "avg_price": 18.43
+   },
+   {
+    "color": "Ceramic Green",
+    "qty": 47,
+    "pct": 1.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 5.41
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 570,
+    "pct": 13.8
+   },
+   {
+    "size": "S",
+    "qty": 1055,
+    "pct": 25.5
+   },
+   {
+    "size": "M",
+    "qty": 1176,
+    "pct": 28.5
+   },
+   {
+    "size": "L",
+    "qty": 727,
+    "pct": 17.6
+   },
+   {
+    "size": "XL",
+    "qty": 379,
+    "pct": 9.2
+   },
+   {
+    "size": "XXL",
+    "qty": 226,
+    "pct": 5.5
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 2582,
+    "pct": 62.5,
+    "styles": {
+     "7210": 2582
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 1551,
+    "pct": 37.5,
+    "styles": {
+     "7211": 1551
+    }
+   }
+  ]
+ },
+ "1731026394568233266": {
+  "total_qty": 1493,
+  "return_qty": 48,
+  "return_rate_pct": 3.2,
+  "styles": {
+   "7221": 1493
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 1307,
+    "pct": 87.5,
+    "return_qty": 38,
+    "return_rate_pct": 2.9,
+    "avg_price": 23.72
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 58,
+    "pct": 3.9,
+    "return_qty": 2,
+    "return_rate_pct": 3.4,
+    "avg_price": 20.0
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 56,
+    "pct": 3.8,
+    "return_qty": 3,
+    "return_rate_pct": 5.4,
+    "avg_price": 21.91
+   },
+   {
+    "color": "Cocoa",
+    "qty": 47,
+    "pct": 3.1,
+    "return_qty": 4,
+    "return_rate_pct": 8.5,
+    "avg_price": 20.81
+   },
+   {
+    "color": "Eclipse",
+    "qty": 25,
+    "pct": 1.7,
+    "return_qty": 1,
+    "return_rate_pct": 4.0,
+    "avg_price": 22.13
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 126,
+    "pct": 8.4
+   },
+   {
+    "size": "S",
+    "qty": 406,
+    "pct": 27.2
+   },
+   {
+    "size": "M",
+    "qty": 449,
+    "pct": 30.1
+   },
+   {
+    "size": "L",
+    "qty": 331,
+    "pct": 22.2
+   },
+   {
+    "size": "XL",
+    "qty": 142,
+    "pct": 9.5
+   },
+   {
+    "size": "XXL",
+    "qty": 39,
+    "pct": 2.6
+   }
+  ],
+  "inseams": []
+ },
+ "1730451949946507570": {
+  "total_qty": 1295,
+  "return_qty": 77,
+  "return_rate_pct": 5.9,
+  "styles": {
+   "7212": 872,
+   "7213": 423
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 538,
+    "pct": 41.5,
+    "return_qty": 38,
+    "return_rate_pct": 7.1,
+    "avg_price": 21.25
+   },
+   {
+    "color": "Cocoa",
+    "qty": 327,
+    "pct": 25.3,
+    "return_qty": 20,
+    "return_rate_pct": 6.1,
+    "avg_price": 23.3
+   },
+   {
+    "color": "Espresso",
+    "qty": 197,
+    "pct": 15.2,
+    "return_qty": 10,
+    "return_rate_pct": 5.1,
+    "avg_price": 25.34
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 86,
+    "pct": 6.6,
+    "return_qty": 3,
+    "return_rate_pct": 3.5,
+    "avg_price": 18.88
+   },
+   {
+    "color": "Dark Jasper",
+    "qty": 62,
+    "pct": 4.8,
+    "return_qty": 2,
+    "return_rate_pct": 3.2,
+    "avg_price": 16.39
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 44,
+    "pct": 3.4,
+    "return_qty": 1,
+    "return_rate_pct": 2.3,
+    "avg_price": 23.98
+   },
+   {
+    "color": "Plum Red",
+    "qty": 41,
+    "pct": 3.2,
+    "return_qty": 3,
+    "return_rate_pct": 7.3,
+    "avg_price": 18.35
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 86,
+    "pct": 6.6
+   },
+   {
+    "size": "S",
+    "qty": 282,
+    "pct": 21.8
+   },
+   {
+    "size": "M",
+    "qty": 331,
+    "pct": 25.6
+   },
+   {
+    "size": "L",
+    "qty": 271,
+    "pct": 20.9
+   },
+   {
+    "size": "XL",
+    "qty": 221,
+    "pct": 17.1
+   },
+   {
+    "size": "XXL",
+    "qty": 104,
+    "pct": 8.0
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 872,
+    "pct": 67.3,
+    "styles": {
+     "7212": 872
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 423,
+    "pct": 32.7,
+    "styles": {
+     "7213": 423
+    }
+   }
+  ]
+ },
+ "1731345767941574962": {
+  "total_qty": 651,
+  "return_qty": 25,
+  "return_rate_pct": 3.8,
+  "styles": {
+   "7210": 413,
+   "7211": 238
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 357,
+    "pct": 54.8,
+    "return_qty": 12,
+    "return_rate_pct": 3.4,
+    "avg_price": 21.91
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 64,
+    "pct": 9.8,
+    "return_qty": 2,
+    "return_rate_pct": 3.1,
+    "avg_price": 21.58
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 46,
+    "pct": 7.1,
+    "return_qty": 3,
+    "return_rate_pct": 6.5,
+    "avg_price": 23.79
+   },
+   {
+    "color": "Espresso",
+    "qty": 44,
+    "pct": 6.8,
+    "return_qty": 4,
+    "return_rate_pct": 9.1,
+    "avg_price": 20.65
+   },
+   {
+    "color": "Plum Red",
+    "qty": 40,
+    "pct": 6.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 17.71
+   },
+   {
+    "color": "Cocoa",
+    "qty": 38,
+    "pct": 5.8,
+    "return_qty": 2,
+    "return_rate_pct": 5.3,
+    "avg_price": 22.17
+   },
+   {
+    "color": "Mulberry Purple",
+    "qty": 17,
+    "pct": 2.6,
+    "return_qty": 1,
+    "return_rate_pct": 5.9,
+    "avg_price": 15.68
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 17,
+    "pct": 2.6,
+    "return_qty": 1,
+    "return_rate_pct": 5.9,
+    "avg_price": 20.03
+   },
+   {
+    "color": "Dark Jasper",
+    "qty": 15,
+    "pct": 2.3,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 22.92
+   },
+   {
+    "color": "Eclipse",
+    "qty": 11,
+    "pct": 1.7,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 21.94
+   },
+   {
+    "color": "Ceramic Green",
+    "qty": 2,
+    "pct": 0.3,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 11.95
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 98,
+    "pct": 15.1
+   },
+   {
+    "size": "S",
+    "qty": 119,
+    "pct": 18.3
+   },
+   {
+    "size": "M",
+    "qty": 208,
+    "pct": 32.0
+   },
+   {
+    "size": "L",
+    "qty": 133,
+    "pct": 20.4
+   },
+   {
+    "size": "XL",
+    "qty": 64,
+    "pct": 9.8
+   },
+   {
+    "size": "XXL",
+    "qty": 29,
+    "pct": 4.5
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 413,
+    "pct": 63.4,
+    "styles": {
+     "7210": 413
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 238,
+    "pct": 36.6,
+    "styles": {
+     "7211": 238
+    }
+   }
+  ]
+ },
+ "1729758083991245106": {
+  "total_qty": 187,
+  "return_qty": 8,
+  "return_rate_pct": 4.3,
+  "styles": {
+   "7860": 187
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 123,
+    "pct": 65.8,
+    "return_qty": 4,
+    "return_rate_pct": 3.3,
+    "avg_price": 15.68
+   },
+   {
+    "color": "Navy",
+    "qty": 37,
+    "pct": 19.8,
+    "return_qty": 2,
+    "return_rate_pct": 5.4,
+    "avg_price": 14.76
+   },
+   {
+    "color": "Charcoal Grey",
+    "qty": 27,
+    "pct": 14.4,
+    "return_qty": 2,
+    "return_rate_pct": 7.4,
+    "avg_price": 15.18
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 9,
+    "pct": 4.8
+   },
+   {
+    "size": "S",
+    "qty": 31,
+    "pct": 16.6
+   },
+   {
+    "size": "M",
+    "qty": 66,
+    "pct": 35.3
+   },
+   {
+    "size": "L",
+    "qty": 54,
+    "pct": 28.9
+   },
+   {
+    "size": "XL",
+    "qty": 27,
+    "pct": 14.4
+   }
+  ],
+  "inseams": []
+ },
+ "1731703957257949490": {
+  "total_qty": 159,
+  "return_qty": 2,
+  "return_rate_pct": 1.3,
+  "styles": {
+   "7515": 159
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 62,
+    "pct": 39.0,
+    "return_qty": 1,
+    "return_rate_pct": 1.6,
+    "avg_price": 2.91
+   },
+   {
+    "color": "Plum Red",
+    "qty": 29,
+    "pct": 18.2,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.97
+   },
+   {
+    "color": "Espresso",
+    "qty": 22,
+    "pct": 13.8,
+    "return_qty": 1,
+    "return_rate_pct": 4.5,
+    "avg_price": 1.73
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 17,
+    "pct": 10.7,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 9,
+    "pct": 5.7,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 3.74
+   },
+   {
+    "color": "Baleine Blue",
+    "qty": 8,
+    "pct": 5.0,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 3.23
+   },
+   {
+    "color": "Eclipse",
+    "qty": 7,
+    "pct": 4.4,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 5.25
+   },
+   {
+    "color": "Titan",
+    "qty": 5,
+    "pct": 3.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 13,
+    "pct": 8.2
+   },
+   {
+    "size": "S",
+    "qty": 41,
+    "pct": 25.8
+   },
+   {
+    "size": "M",
+    "qty": 52,
+    "pct": 32.7
+   },
+   {
+    "size": "L",
+    "qty": 30,
+    "pct": 18.9
+   },
+   {
+    "size": "XL",
+    "qty": 12,
+    "pct": 7.5
+   },
+   {
+    "size": "XXL",
+    "qty": 11,
+    "pct": 6.9
+   }
+  ],
+  "inseams": []
+ },
+ "1732454925700665650": {
+  "total_qty": 72,
+  "return_qty": 2,
+  "return_rate_pct": 2.8,
+  "styles": {
+   "7560": 51,
+   "7561": 21
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 32,
+    "pct": 44.4,
+    "return_qty": 2,
+    "return_rate_pct": 6.2,
+    "avg_price": 17.52
+   },
+   {
+    "color": "Espresso",
+    "qty": 9,
+    "pct": 12.5,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.96
+   },
+   {
+    "color": "Eclipse",
+    "qty": 8,
+    "pct": 11.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 15.76
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 8,
+    "pct": 11.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.16
+   },
+   {
+    "color": "Cocoa",
+    "qty": 6,
+    "pct": 8.3,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.62
+   },
+   {
+    "color": "Dark Jasper",
+    "qty": 4,
+    "pct": 5.6,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.84
+   },
+   {
+    "color": "Plum Red",
+    "qty": 3,
+    "pct": 4.2,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.44
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 2,
+    "pct": 2.8,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 16.21
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 4,
+    "pct": 5.6
+   },
+   {
+    "size": "S",
+    "qty": 18,
+    "pct": 25.0
+   },
+   {
+    "size": "M",
+    "qty": 17,
+    "pct": 23.6
+   },
+   {
+    "size": "L",
+    "qty": 29,
+    "pct": 40.3
+   },
+   {
+    "size": "XL",
+    "qty": 4,
+    "pct": 5.6
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 51,
+    "pct": 70.8,
+    "styles": {
+     "7560": 51
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 21,
+    "pct": 29.2,
+    "styles": {
+     "7561": 21
+    }
+   }
+  ]
+ },
+ "1729440590065471794": {
+  "total_qty": 70,
+  "return_qty": 4,
+  "return_rate_pct": 5.7,
+  "styles": {
+   "7004": 45,
+   "7003": 25
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 61,
+    "pct": 87.1,
+    "return_qty": 1,
+    "return_rate_pct": 1.6,
+    "avg_price": 24.73
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 3,
+    "pct": 4.3,
+    "return_qty": 3,
+    "return_rate_pct": 100.0,
+    "avg_price": 28.0
+   },
+   {
+    "color": "Cocoa",
+    "qty": 2,
+    "pct": 2.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 23.04
+   },
+   {
+    "color": "Olive",
+    "qty": 2,
+    "pct": 2.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 28.0
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 1,
+    "pct": 1.4,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 28.0
+   },
+   {
+    "color": "Major Brown",
+    "qty": 1,
+    "pct": 1.4,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 27.99
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 12,
+    "pct": 17.1
+   },
+   {
+    "size": "S",
+    "qty": 6,
+    "pct": 8.6
+   },
+   {
+    "size": "M",
+    "qty": 11,
+    "pct": 15.7
+   },
+   {
+    "size": "L",
+    "qty": 18,
+    "pct": 25.7
+   },
+   {
+    "size": "XL",
+    "qty": 2,
+    "pct": 2.9
+   },
+   {
+    "size": "XXL",
+    "qty": 21,
+    "pct": 30.0
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 25,
+    "pct": 35.7,
+    "styles": {
+     "7003": 25
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 45,
+    "pct": 64.3,
+    "styles": {
+     "7004": 45
+    }
+   }
+  ]
+ },
+ "1731391455434543410": {
+  "total_qty": 57,
+  "return_qty": 1,
+  "return_rate_pct": 1.8,
+  "styles": {
+   "7210": 34,
+   "7211": 23
+  },
+  "colors": [
+   {
+    "color": "Ceramic Green",
+    "qty": 12,
+    "pct": 21.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 7.14
+   },
+   {
+    "color": "Pine Grove",
+    "qty": 12,
+    "pct": 21.1,
+    "return_qty": 1,
+    "return_rate_pct": 8.3,
+    "avg_price": 16.35
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 10,
+    "pct": 17.5,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 10.32
+   },
+   {
+    "color": "Mulberry Purple",
+    "qty": 7,
+    "pct": 12.3,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 10.76
+   },
+   {
+    "color": "Titan",
+    "qty": 7,
+    "pct": 12.3,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 20.07
+   },
+   {
+    "color": "Hot Pink",
+    "qty": 5,
+    "pct": 8.8,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 11.12
+   },
+   {
+    "color": "Jacaranda Purple",
+    "qty": 2,
+    "pct": 3.5,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 10.54
+   },
+   {
+    "color": "Faded Denim",
+    "qty": 2,
+    "pct": 3.5,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 6,
+    "pct": 10.5
+   },
+   {
+    "size": "S",
+    "qty": 22,
+    "pct": 38.6
+   },
+   {
+    "size": "M",
+    "qty": 14,
+    "pct": 24.6
+   },
+   {
+    "size": "L",
+    "qty": 11,
+    "pct": 19.3
+   },
+   {
+    "size": "XL",
+    "qty": 2,
+    "pct": 3.5
+   },
+   {
+    "size": "XXL",
+    "qty": 2,
+    "pct": 3.5
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 34,
+    "pct": 59.6,
+    "styles": {
+     "7210": 34
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 23,
+    "pct": 40.4,
+    "styles": {
+     "7211": 23
+    }
+   }
+  ]
+ },
+ "1731539942328668466": {
+  "total_qty": 56,
+  "return_qty": 4,
+  "return_rate_pct": 7.1,
+  "styles": {
+   "7516": 56
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 20,
+    "pct": 35.7,
+    "return_qty": 1,
+    "return_rate_pct": 5.0,
+    "avg_price": 25.3
+   },
+   {
+    "color": "Plum Red",
+    "qty": 10,
+    "pct": 17.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 17.93
+   },
+   {
+    "color": "Espresso",
+    "qty": 8,
+    "pct": 14.3,
+    "return_qty": 1,
+    "return_rate_pct": 12.5,
+    "avg_price": 21.04
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 5,
+    "pct": 8.9,
+    "return_qty": 1,
+    "return_rate_pct": 20.0,
+    "avg_price": 28.58
+   },
+   {
+    "color": "Cocoa",
+    "qty": 4,
+    "pct": 7.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 5.06
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 3,
+    "pct": 5.4,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 21.74
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 3,
+    "pct": 5.4,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 8.18
+   },
+   {
+    "color": "Major Brown",
+    "qty": 2,
+    "pct": 3.6,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   },
+   {
+    "color": "Eclipse",
+    "qty": 1,
+    "pct": 1.8,
+    "return_qty": 1,
+    "return_rate_pct": 100.0,
+    "avg_price": 28.0
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 5,
+    "pct": 8.9
+   },
+   {
+    "size": "S",
+    "qty": 16,
+    "pct": 28.6
+   },
+   {
+    "size": "M",
+    "qty": 15,
+    "pct": 26.8
+   },
+   {
+    "size": "L",
+    "qty": 15,
+    "pct": 26.8
+   },
+   {
+    "size": "XL",
+    "qty": 3,
+    "pct": 5.4
+   },
+   {
+    "size": "XXL",
+    "qty": 2,
+    "pct": 3.6
+   }
+  ],
+  "inseams": []
+ },
+ "1729762042158354738": {
+  "total_qty": 53,
+  "return_qty": 1,
+  "return_rate_pct": 1.9,
+  "styles": {
+   "7825B": 53
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 47,
+    "pct": 88.7,
+    "return_qty": 1,
+    "return_rate_pct": 2.1,
+    "avg_price": 25.82
+   },
+   {
+    "color": "Olive Green",
+    "qty": 3,
+    "pct": 5.7,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 22.73
+   },
+   {
+    "color": "Charcoal Grey",
+    "qty": 1,
+    "pct": 1.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 22.0
+   },
+   {
+    "color": "Dusty Red",
+    "qty": 1,
+    "pct": 1.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 20.24
+   },
+   {
+    "color": "True Navy",
+    "qty": 1,
+    "pct": 1.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 29.0
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 10,
+    "pct": 18.9
+   },
+   {
+    "size": "S",
+    "qty": 12,
+    "pct": 22.6
+   },
+   {
+    "size": "M",
+    "qty": 18,
+    "pct": 34.0
+   },
+   {
+    "size": "L",
+    "qty": 8,
+    "pct": 15.1
+   },
+   {
+    "size": "XL",
+    "qty": 5,
+    "pct": 9.4
+   }
+  ],
+  "inseams": []
+ },
+ "1731224288782160178": {
+  "total_qty": 49,
+  "return_qty": 7,
+  "return_rate_pct": 14.3,
+  "styles": {
+   "7227": 49
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 18,
+    "pct": 36.7,
+    "return_qty": 1,
+    "return_rate_pct": 5.6,
+    "avg_price": 25.58
+   },
+   {
+    "color": "Grey Camouflage",
+    "qty": 7,
+    "pct": 14.3,
+    "return_qty": 3,
+    "return_rate_pct": 42.9,
+    "avg_price": 27.67
+   },
+   {
+    "color": "Espresso",
+    "qty": 6,
+    "pct": 12.2,
+    "return_qty": 1,
+    "return_rate_pct": 16.7,
+    "avg_price": 24.54
+   },
+   {
+    "color": "Eclipse",
+    "qty": 4,
+    "pct": 8.2,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 25.4
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 4,
+    "pct": 8.2,
+    "return_qty": 2,
+    "return_rate_pct": 50.0,
+    "avg_price": 22.92
+   },
+   {
+    "color": "Plum Red",
+    "qty": 4,
+    "pct": 8.2,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 26.61
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 3,
+    "pct": 6.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 22.99
+   },
+   {
+    "color": "Cocoa",
+    "qty": 2,
+    "pct": 4.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 29.0
+   },
+   {
+    "color": "Roasted Chestnut",
+    "qty": 1,
+    "pct": 2.0,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 26.36
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 1,
+    "pct": 2.0
+   },
+   {
+    "size": "S",
+    "qty": 9,
+    "pct": 18.4
+   },
+   {
+    "size": "M",
+    "qty": 25,
+    "pct": 51.0
+   },
+   {
+    "size": "L",
+    "qty": 6,
+    "pct": 12.2
+   },
+   {
+    "size": "XL",
+    "qty": 5,
+    "pct": 10.2
+   },
+   {
+    "size": "XXL",
+    "qty": 3,
+    "pct": 6.1
+   }
+  ],
+  "inseams": []
+ },
+ "1729476233908293938": {
+  "total_qty": 35,
+  "return_qty": 6,
+  "return_rate_pct": 17.1,
+  "styles": {
+   "7093": 19,
+   "7092": 16
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 33,
+    "pct": 94.3,
+    "return_qty": 5,
+    "return_rate_pct": 15.2,
+    "avg_price": 31.31
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 1,
+    "pct": 2.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 31.28
+   },
+   {
+    "color": "Olive",
+    "qty": 1,
+    "pct": 2.9,
+    "return_qty": 1,
+    "return_rate_pct": 100.0,
+    "avg_price": 29.92
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 2,
+    "pct": 5.7
+   },
+   {
+    "size": "S",
+    "qty": 5,
+    "pct": 14.3
+   },
+   {
+    "size": "M",
+    "qty": 8,
+    "pct": 22.9
+   },
+   {
+    "size": "L",
+    "qty": 10,
+    "pct": 28.6
+   },
+   {
+    "size": "XL",
+    "qty": 9,
+    "pct": 25.7
+   },
+   {
+    "size": "XXL",
+    "qty": 1,
+    "pct": 2.9
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "29.5\"",
+    "qty": 16,
+    "pct": 45.7,
+    "styles": {
+     "7092": 16
+    }
+   },
+   {
+    "inseam": "31.5\"",
+    "qty": 19,
+    "pct": 54.3,
+    "styles": {
+     "7093": 19
+    }
+   }
+  ]
+ },
+ "1732815093337461042": {
+  "total_qty": 31,
+  "return_qty": 2,
+  "return_rate_pct": 6.5,
+  "styles": {
+   "6100": 19,
+   "6101": 12
+  },
+  "colors": [
+   {
+    "color": "Black",
+    "qty": 15,
+    "pct": 48.4,
+    "return_qty": 1,
+    "return_rate_pct": 6.7,
+    "avg_price": 15.6
+   },
+   {
+    "color": "Dark Carbon",
+    "qty": 7,
+    "pct": 22.6,
+    "return_qty": 1,
+    "return_rate_pct": 14.3,
+    "avg_price": 5.14
+   },
+   {
+    "color": "Espresso",
+    "qty": 5,
+    "pct": 16.1,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   },
+   {
+    "color": "Blue Ink",
+    "qty": 4,
+    "pct": 12.9,
+    "return_qty": 0,
+    "return_rate_pct": 0.0,
+    "avg_price": 0.0
+   }
+  ],
+  "sizes": [
+   {
+    "size": "XS",
+    "qty": 5,
+    "pct": 16.1
+   },
+   {
+    "size": "S",
+    "qty": 7,
+    "pct": 22.6
+   },
+   {
+    "size": "M",
+    "qty": 7,
+    "pct": 22.6
+   },
+   {
+    "size": "L",
+    "qty": 10,
+    "pct": 32.3
+   },
+   {
+    "size": "XL",
+    "qty": 2,
+    "pct": 6.5
+   }
+  ],
+  "inseams": [
+   {
+    "inseam": "25\"",
+    "qty": 19,
+    "pct": 61.3,
+    "styles": {
+     "6100": 19
+    }
+   },
+   {
+    "inseam": "28\"",
+    "qty": 12,
+    "pct": 38.7,
+    "styles": {
+     "6101": 12
+    }
+   }
+  ]
+ }
+}
