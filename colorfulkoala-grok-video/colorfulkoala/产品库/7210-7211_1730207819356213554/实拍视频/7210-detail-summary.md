@@ -18,3 +18,9 @@
 7. 口袋：拍到的部分没看到口袋。
 8. 长度/版型：裤腿是折起来的，没拍到全长，也没上身，看不出长度和版型。
 9. 瑕疵：未见线头、污渍或破损。
+
+## 2026-12-18 用户纠偏硬规则（必读）
+- **大腿外侧完全无口袋、无外侧缝线**：7210 款大腿外侧是一整片光滑连续的面料，**既没有侧袋，也没有大腿外侧竖缝**；整条裤腿**只有大腿内侧有缝线（inseam）**。
+- **Grok 提示词写法要求**：
+  1. 必须正向写清：`completely smooth, seamless outer thighs and hips with zero outer-leg seams and zero outer pockets; the only leg seams are along the inner thighs (inseams)`。
+  2. **禁止**在提示词里出现诱发模型画侧袋的否定词或手部动作（不要写“no side pockets”，不要设计手摸/轻点大腿外侧或胯侧的动作），否则视频模型极易凭惯性画出侧袋和外侧竖缝。
