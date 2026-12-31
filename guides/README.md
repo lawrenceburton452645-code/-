@@ -14,6 +14,10 @@
 | [ai-video-realism/repo_list.md](ai-video-realism/repo_list.md) | **真实感调研来源仓库清单** | 溯源各条真实感技巧对应的 GitHub 开源仓库 |
 | [tiktok-us-womens-apparel/2026-12/README.md](tiktok-us-womens-apparel/2026-12/README.md) | **2026 年 12 月 TikTok 美区女装与瑜伽裤 300k+ 爆款目录**（36 条，其中瑜伽裤 17 条；[CSV](tiktok-us-womens-apparel/2026-12/catalog.csv) · [JSON](tiktok-us-womens-apparel/2026-12/catalog.json)） | 查阅美区爆款视频链接、发布时间、播放量与互动数据；原片保存在云端电脑 |
 | [tiktok-us-womens-apparel/2026-12/ANALYSIS.md](tiktok-us-womens-apparel/2026-12/ANALYSIS.md) | **2026 年 12 月 TikTok 美区女装 300k+ 视频拆解** | 学习开场钩子、真实场景、镜头节奏与高收藏视频规律，参考后续 7210 创作方向 |
+| [colorfulkoala-7210/prompt_craft_synthesis_2026-12-31.md](colorfulkoala-7210/prompt_craft_synthesis_2026-12-31.md) | **7210 视频提示词复盘与升级总结（2026-12-31）** | 查阅 iPhone 30fps 实拍光学、中性自然光与美式生活场景的提示词升级 |
+| [colorfulkoala-7210/7210_creative_contrast_ideas_2027.md](colorfulkoala-7210/7210_creative_contrast_ideas_2027.md) | **7210 美区 TikTok Shop 挂车转化脚本库（10 组）** | 选择带货转化脚本，参考分镜及英中后期口播与尺码话术 |
+| [colorfulkoala-7210/github_repo_full_audit_2026-12-31.md](colorfulkoala-7210/github_repo_full_audit_2026-12-31.md) | **GitHub 知识库全量审计（2026-12-31）** | 了解仓库项目分布、已沉淀方法、产品与尺码红线及版本差异 |
+| [colorfulkoala-grok-video-model-fit](../colorfulkoala-grok-video/skill/colorfulkoala-grok-video-model-fit/SKILL.md) · [colorfulkoala-grok-video](../colorfulkoala-grok-video/skill/colorfulkoala-grok-video/SKILL.md) | **Colorfulkoala 7210 最新视频技能** | 按最新提示词规范与端到端工作流制作带货视频 |
 
 ---
 
@@ -25,6 +29,8 @@
 - **写带货视频卖点—动作对应与分镜五要素**：看 [atelier-canvas/README.md 第 3 & 5.1 节](atelier-canvas/README.md#51-短视频爆款带货jimengcatalogjson)
 - **查手机实拍、光线与环境英文短语**：看 [ai-video-realism/README.md](ai-video-realism/README.md)
 - **查 Atelier-Canvas 完整源码与 1.7 万+ 离线灵感 JSON**：见 Fork 仓库 [lawrenceburton452645-code/Atelier-Canvas](https://github.com/lawrenceburton452645-code/Atelier-Canvas)
+
+- **查 Colorfulkoala 7210 最新提示词、转化脚本与知识库审计**：看 [提示词复盘](colorfulkoala-7210/prompt_craft_synthesis_2026-12-31.md)、[10 组转化脚本](colorfulkoala-7210/7210_creative_contrast_ideas_2027.md)、[全仓审计](colorfulkoala-7210/github_repo_full_audit_2026-12-31.md)
 
 ---
 
