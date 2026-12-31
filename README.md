@@ -14,6 +14,7 @@
 - **方法论总索引**：[guides/README.md](guides/README.md)
   - [Atelier-Canvas 通用电商与视频方法论](guides/atelier-canvas/README.md) · [带货技能原文摘录](guides/atelier-canvas/shoppable_skills.txt)（完整源码与 1.7 万+ 灵感库 Fork：[lawrenceburton452645-code/Atelier-Canvas](https://github.com/lawrenceburton452645-code/Atelier-Canvas)）
   - [AI 视频真实感指南](guides/ai-video-realism/README.md) · [开源仓库清单](guides/ai-video-realism/repo_list.md)
+  - [2026 年 12 月 TikTok 美区女装与瑜伽裤 300k+ 爆款目录](guides/tiktok-us-womens-apparel/2026-12/README.md) · [完整拆解](guides/tiktok-us-womens-apparel/2026-12/ANALYSIS.md)
 - **Colorfulkoala 带货视频工作区**：[colorfulkoala-grok-video/README.md](colorfulkoala-grok-video/README.md)（产品库、模板库、同行爆款拆解与提示词样例）
 - **TikTok + CapCut 后期工作流**：[tiktok-capcut-full-workflow/README.md](tiktok-capcut-full-workflow/README.md)
 - **平台提示词参考**：[Muse 官方提示词示例](muse-official-examples-prompts.md) · [视频提示词底层逻辑](video-prompt-logic-and-official.md) · [Grok 视频使用说明](grok-editor-video-使用说明.md)
